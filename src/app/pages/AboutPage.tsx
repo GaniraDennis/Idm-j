@@ -205,6 +205,70 @@ export function AboutPage() {
         </div>
       </section>
 
+      {/* Our Leadership */}
+      <section className="py-24 bg-white">
+        <div className="container mx-auto px-6 lg:px-12">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+              Our Leadership
+            </h2>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              Meet the visionary leading this movement
+            </p>
+          </div>
+
+          <div className="max-w-4xl mx-auto">
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 items-start">
+              <div className="lg:col-span-1">
+                <div className="rounded-2xl overflow-hidden shadow-2xl">
+                  <img
+                    src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Founder.CR2-txHZnhbPnyEfAbErfJbB1G56nlQp89.jpeg"
+                    alt="Jackson Macharia"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+              </div>
+              <div className="lg:col-span-2">
+                <div className="space-y-6">
+                  <div>
+                    <h3 className="text-4xl font-bold text-gray-900 mb-2">Jackson Macharia</h3>
+                    <p className="text-2xl text-[#6b46c1] font-semibold mb-6">Founder & Ministry Director</p>
+                  </div>
+                  
+                  <p className="text-lg text-gray-600 leading-relaxed">
+                    Jackson Macharia is a strategic ministry leader, publisher, and disciple‑making trainer with over 15 years of experience in youth ministry. He currently serves as Ministry Director at Youth for Christ (Kenya)—one of the world's largest youth evangelism and discipleship movements.
+                  </p>
+                  
+                  <p className="text-lg text-gray-600 leading-relaxed">
+                    Jackson leads the Intentional Discipleship Movement with a passion to equip disciple‑makers and youth leaders across Africa. He also heads Piranhajack Publishing House, a boutique publishing firm that helps brands and authors communicate with clarity and purpose.
+                  </p>
+                  
+                  <p className="text-lg text-gray-600 leading-relaxed">
+                    Across his work, Jackson integrates biblical depth, leadership development, storytelling, and scalable systems to drive lasting transformation.
+                  </p>
+                  
+                  <p className="text-lg text-gray-600 leading-relaxed">
+                    He is married and actively serves churches and leaders in Nairobi and across the continent.
+                  </p>
+                  
+                  <div className="pt-6 border-t border-gray-200">
+                    <div className="flex gap-4 items-center">
+                      <div className="w-16 h-16 bg-gradient-to-br from-[#6b46c1] to-[#7cb342] rounded-full flex items-center justify-center text-white text-2xl font-bold">
+                        JM
+                      </div>
+                      <div>
+                        <p className="font-semibold text-gray-900">Jackson Macharia</p>
+                        <p className="text-gray-600">Founder, IDM</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Scripture Foundation */}
       <section className="py-24 bg-gradient-to-br from-gray-900 to-black text-white">
         <div className="container mx-auto px-6 lg:px-12">

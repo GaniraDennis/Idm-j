@@ -1,5 +1,4 @@
 import { useState, useEffect } from 'react';
-import logo from 'figma:asset/ced32bb6ef5ffe25d9e72991316017a6ec37433e.png';
 
 interface HeaderProps {
   currentPage: string;
@@ -41,7 +40,7 @@ export function Header({ currentPage, onNavigate }: HeaderProps) {
             onClick={() => onNavigate('home')}
           >
             <img
-              src={logo}
+              src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IDM_Logo_Wide-removebg-preview-LD8sJJbmME19CFAnynGxUKcye5hVYl.png"
               alt="IDM Logo"
               className={`transition-all duration-500 ${
                 isScrolled ? 'h-12' : 'h-16'

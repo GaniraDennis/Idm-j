@@ -378,20 +378,23 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 <div className="inline-block px-4 py-2 bg-[#7cb342]/10 text-[#7cb342] font-semibold rounded-full mb-6 animate-pulse-strong">
                   Meet the Founder
                 </div>
-                <h2 className="text-4xl font-bold text-gray-900 mb-6">
-                  Led by Conviction, Driven by Kingdom Purpose
+                <h2 className="text-4xl font-bold text-gray-900 mb-2">
+                  Jackson Macharia
                 </h2>
+                <p className="text-xl text-[#6b46c1] font-semibold mb-6">
+                  Founder & Ministry Director
+                </p>
                 <p className="text-lg text-gray-600 leading-relaxed mb-6">
                   IDM was born from a deep conviction that the Church needs more than programs—we need disciples. Leaders who know the Word, walk in the Spirit, and multiply Kingdom impact wherever they go.
                 </p>
                 <p className="text-lg text-gray-600 leading-relaxed mb-6">
-                  Our founder has dedicated their life to equipping the next generation of Kingdom leaders through intentional discipleship, biblical depth, and Spirit-empowered ministry.
+                  Jackson Macharia has dedicated their life to equipping the next generation of Kingdom leaders through intentional discipleship, biblical depth, and Spirit-empowered ministry.
                 </p>
                 <button
                   onClick={() => onNavigate('about')}
                   className="px-6 py-3 bg-[#6b46c1] text-white font-semibold rounded-lg hover:bg-[#5a3ba8] transition-all duration-300 hover:scale-105 inline-flex items-center gap-2 glow"
                 >
-                  Learn Our Story
+                  Meet the Team
                   <FontAwesomeIcon icon={faChevronRight} />
                 </button>
               </motion.div>
@@ -403,8 +406,12 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 whileHover={{ scale: 1.05 }}
                 className="order-1 lg:order-2"
               >
-                <div className="aspect-square bg-gradient-to-br from-[#6b46c1] to-[#7cb342] rounded-2xl overflow-hidden shadow-2xl animate-gradient flex items-center justify-center text-white text-6xl font-bold hover:shadow-3xl transition-shadow duration-300">
-                  IDM
+                <div className="rounded-2xl overflow-hidden shadow-2xl hover:shadow-3xl transition-shadow duration-300">
+                  <img
+                    src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Founder.CR2-txHZnhbPnyEfAbErfJbB1G56nlQp89.jpeg"
+                    alt="Founder of IDM"
+                    className="w-full h-full object-cover"
+                  />
                 </div>
               </motion.div>
             </div>
