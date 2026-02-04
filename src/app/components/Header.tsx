@@ -1,5 +1,4 @@
 import { useState, useEffect } from 'react';
-import logo from 'figma:asset/ced32bb6ef5ffe25d9e72991316017a6ec37433e.png';
 
 interface HeaderProps {
   currentPage: string;
@@ -40,13 +39,11 @@ export function Header({ currentPage, onNavigate }: HeaderProps) {
             className="flex items-center gap-3 cursor-pointer group"
             onClick={() => onNavigate('home')}
           >
-            <img
-              src={logo}
-              alt="IDM Logo"
-              className={`transition-all duration-500 ${
-                isScrolled ? 'h-12' : 'h-16'
-              } group-hover:scale-105`}
-            />
+            <div className={`transition-all duration-500 ${
+              isScrolled ? 'text-2xl' : 'text-3xl'
+            } font-bold bg-gradient-to-r from-[#6b46c1] to-[#7cb342] bg-clip-text text-transparent group-hover:scale-105 inline-block`}>
+              IDM
+            </div>
           </div>
 
           {/* Desktop Navigation */}
