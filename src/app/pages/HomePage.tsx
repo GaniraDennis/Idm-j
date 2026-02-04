@@ -403,8 +403,12 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 whileHover={{ scale: 1.05 }}
                 className="order-1 lg:order-2"
               >
-                <div className="aspect-square bg-gradient-to-br from-[#6b46c1] to-[#7cb342] rounded-2xl overflow-hidden shadow-2xl animate-gradient flex items-center justify-center text-white text-6xl font-bold hover:shadow-3xl transition-shadow duration-300">
-                  IDM
+                <div className="rounded-2xl overflow-hidden shadow-2xl hover:shadow-3xl transition-shadow duration-300">
+                  <img
+                    src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Founder.CR2-txHZnhbPnyEfAbErfJbB1G56nlQp89.jpeg"
+                    alt="Founder of IDM"
+                    className="w-full h-full object-cover"
+                  />
                 </div>
               </motion.div>
             </div>

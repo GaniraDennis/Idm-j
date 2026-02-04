@@ -39,11 +39,13 @@ export function Header({ currentPage, onNavigate }: HeaderProps) {
             className="flex items-center gap-3 cursor-pointer group"
             onClick={() => onNavigate('home')}
           >
-            <div className={`transition-all duration-500 ${
-              isScrolled ? 'text-2xl' : 'text-3xl'
-            } font-bold bg-gradient-to-r from-[#6b46c1] to-[#7cb342] bg-clip-text text-transparent group-hover:scale-105 inline-block`}>
-              IDM
-            </div>
+            <img
+              src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IDM_Logo_Wide-removebg-preview-LD8sJJbmME19CFAnynGxUKcye5hVYl.png"
+              alt="IDM Logo"
+              className={`transition-all duration-500 ${
+                isScrolled ? 'h-12' : 'h-16'
+              } group-hover:scale-105`}
+            />
           </div>
 
           {/* Desktop Navigation */}
